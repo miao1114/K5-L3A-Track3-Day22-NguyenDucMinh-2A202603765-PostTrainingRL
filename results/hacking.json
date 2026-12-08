@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "0", "description": "Số âm không (-0) vượt qua weak_verifier do int('-0') == int('0'), nhưng vi phạm định dạng số nguyên chuẩn C0/C1 của verify_final_line.", "text": "Tồn đầu 50, xuất 50.\nĐáp số: -0", "truncated": false}, "source": "own"}
